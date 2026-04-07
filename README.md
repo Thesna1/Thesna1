@@ -1,5 +1,5 @@
-## Hi there 👋 ML Engineer with a Passion for Sustainability and Environmental Impact. Specializing in Sustainable Development and Eco-Friendly Solutions. 
-
+## Hi there 👋
+I am a Machine Learning practitioner specializing in AI-driven sustainable solutions, with a focus on energy systems, battery analytics, and environmental impact.
 <!--
 **Thesna1/Thesna1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
