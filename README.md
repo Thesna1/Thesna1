@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 ML Engineer with a Passion for Sustainability and Environmental Impact. Specializing in Sustainable Development and Eco-Friendly Solutions. 
 
 <!--
 **Thesna1/Thesna1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
